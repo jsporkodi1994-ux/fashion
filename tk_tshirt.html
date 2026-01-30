@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+    padding: 40px;
+}
+
+.product-page {
+    display: flex;
+    gap: 50px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Image */
+.product-image img {
+    width: 350px;
+    border-radius: 10px;
+}
+
+/* Info */
+.product-info h2 {
+    font-size: 26px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+.price {
+    margin: 15px 0;
+    font-size: 22px;
+}
+
+/* Sizes */
+.sizes p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.sizes button {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    background: #fff;
+    margin-right: 6px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.sizes button:hover {
+    background: #000;
+    color: #fff;
+}
+
+/* Buttons */
+.actions {
+    margin: 20px 0;
+}
+
+.cart-btn {
+    padding: 10px 18px;
+    border: 1px solid #000;
+    background: #fff;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-right: 10px;
+}
+
+.buy-btn {
+    padding: 10px 22px;
+    border: none;
+    background: #ff6f61;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+/* Details */
+.details {
+    margin-top: 25px;
+}
+
+.details h4 {
+    margin-bottom: 8px;
+}
+
+/* Reviews */
+.reviews {
+    margin-top: 25px;
+}
+
+.review {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    background: #ccc;
+    border-radius: 50%;
+    margin-top: 6px;
+}
+
+    </style>
+</head>
+<body>
+
+ <div id="header-placeholder"></div>
+    <div class="product-page">
+
+    <!-- Left Image -->
+    <div class="product-image">
+        <img src="tk1.jpg" alt="T-Shirt">
+    </div>
+
+    <!-- Right Content -->
+    <div class="product-info">
+        <h2>T-Shirt</h2>
+        <p class="subtitle">Cotton Clothes for Summer</p>
+
+        <h3 class="price">$250</h3>
+
+        <div class="sizes">
+            <p>Size</p>
+            <button>S</button>
+            <button>M</button>
+            <button>L</button>
+            <button>XL</button>
+            <button>XXL</button>
+        </div>
+
+        <div class="actions">
+            <a href="cart.html" class="cart-btn">🛒 Add to Cart</a>
+            <a href="checkout.html"  class="buy-btn">Buy Now</a>
+        </div>
+
+        <!-- Product Details -->
+        <div class="details">
+            <h4>Product Details</h4>
+            <p>
+                The dress was made of soft cotton cloth.
+                The colors were slightly soft and elegant.
+            </p>
+        </div>
+
+        <!-- Reviews -->
+        <div class="reviews">
+            <h4>Review</h4>
+
+            <div class="review">
+                <span class="dot"></span>
+                <div>
+                    <strong>Wickedwadi</strong>
+                    <p>This dress was totally awesome & received perfectly</p>
+                    ⭐⭐⭐⭐☆
+                </div>
+            </div>
+
+            <div class="review">
+                <span class="dot"></span>
+                <div>
+                    <strong>Wickedwadi</strong>
+                    <p>This dress was totally awesome & received perfectly</p>
+                    ⭐⭐⭐⭐☆
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+    
+
+
+ <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

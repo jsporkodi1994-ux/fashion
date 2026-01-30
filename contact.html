@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #111;
+}
+
+/* Page title */
+.page-title {
+    text-align: center;
+    margin: 30px 0;
+}
+
+/* Card */
+.contact-card {
+    width: 500px;
+    margin: auto;
+    border: 1px solid #bbb;
+    border-radius: 30px;
+    padding: 40px 35px;
+}
+
+/* Header */
+.card-header h2 {
+    font-size: 22px;
+}
+
+.card-header span {
+    color: #2d5bff;
+}
+
+.card-header p {
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    font-size: 13px;
+}
+
+.input-group input {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #777;
+    padding: 8px 0;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Checkbox */
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    background: #2d5bff;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1f49d8;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .contact-card {
+        width: 90%;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    
+<h1 class="page-title">Contact Us</h1>
+
+<div class="contact-card">
+
+    <div class="card-header">
+        <h2>Contact <span>Us</span></h2>
+        <p>Let’s get in touch!</p>
+    </div>
+
+    <form class="contact-form">
+
+        <div class="input-group">
+            <label>Name</label>
+            <input type="text">
+        </div>
+
+        <div class="input-group">
+            <label>Email</label>
+            <input type="email">
+        </div>
+
+        <div class="input-group">
+            <label>Contact</label>
+            <input type="text">
+        </div>
+
+        <div class="checkbox">
+            <input type="checkbox" id="news">
+            <label for="news">I would like to revive newsletter</label>
+        </div>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</div>
+
+
+    
+   <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

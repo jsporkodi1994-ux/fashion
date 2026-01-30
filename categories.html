@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #111;
+}
+
+.category-section {
+    width: 90%;
+    margin: 40px auto;
+}
+
+/* Filters */
+.filters {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.filters li {
+    cursor: pointer;
+    color: #000;
+}
+
+.filters .active {
+    color: #ff5a5a;
+}
+
+/* Products */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.product-card h4 {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.price {
+    float: right;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.product-card p {
+    font-size: 12px;
+    color: #777;
+    margin-top: 4px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.buy-btn {
+    position: absolute;
+    bottom: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ff6f61;
+    color: #fff;
+    border: none;
+    padding: 8px 22px;
+    font-size: 13px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: fade 0.3s;
+}
+
+    </style>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <section class="category-section">
+
+    <!-- FILTER MENU -->
+    <ul class="filters">
+        <a href="categories.html"><li class="active">All</li></a>
+        <a href="modern.html"><li>Modern</li></a>
+        <a href="traditional.html"><li>Traditional</li></a>
+        <a href="casual.html"><li>Casual</li></a>
+        <a href="formal.html"><li>Formals</li></a>
+    </ul>
+
+    <!-- PRODUCTS -->
+    <div class="product-grid">
+
+       <div class="product-card">
+            <img src="c1.jpg">
+            <a href="m_tshirt.html" class="buy-btn">Buy Now</a>
+            <h5>T-Shirt & Jean</h5>
+            <span class="price">$800</span>
+            <p>Casual wear</p>
+        </div>
+
+        <div class="product-card">
+            <img src="c2.jpg">
+            <button class="buy-btn">Buy Now</button>
+            <h5>Saree</h5>
+            <span class="price">$2000</span>
+            <p>Traditional wear</p>
+        </div>
+
+        <div class="product-card">
+            <img src="c3.jpg">
+            <button class="buy-btn">Buy Now</button>
+            <h5>T-Shirt & Jean</h5>
+            <span class="price">$800</span>
+            <p>Casual wear</p>
+        </div>
+
+        <div class="product-card">
+            <img src="c4.jpg">
+            <button class="buy-btn">Buy Now</button>
+            <h5>Kurti</h5>
+            <span class="price">$500</span>
+            <p>Festival Wear</p>
+        </div>
+
+        <div class="product-card">
+            <img src="c4.jpg">
+            <button class="buy-btn">Buy Now</button>
+            <h5>Kurti</h5>
+            <span class="price">$500</span>
+            <p>Festival Wear</p>
+        </div>
+
+        <div class="product-card">
+            <img src="c2.jpg">
+            <button class="buy-btn">Buy Now</button>
+            <h5>Saree</h5>
+            <span class="price">$2000</span>
+            <p>Traditional wear</p>
+        </div>
+
+         <div class="product-card">
+            <img src="c7.jpg">
+            <button class="buy-btn">Buy Now</button>
+            <h5>Shoot</h5>
+            <span class="price">$800</span>
+            <p>Formal wear</p>
+        </div>
+
+        <div class="product-card">
+            <img src="c1.jpg">
+             <a href="m_tshirt.html" class="buy-btn">Buy Now</a>
+            <h5>T-Shirt & Jeans</h5>
+            <span class="price">$2000</span>
+            <p>Casual wear</p>
+        </div>
+
+        <div class="product-card">
+            <img src="c9.jpg">
+            <button class="buy-btn">Buy Now</button>
+            <h5>T-Shirt & Jean</h5>
+            <span class="price">$800</span>
+            <p>Casual wear</p>
+        </div>
+
+        <div class="product-card">
+            <img src="c1.jpg">
+             <a href="m_tshirt.html" class="buy-btn">Buy Now</a>
+            <h5>T-Shirt & Jean</h5>
+            <span class="price">$500</span>
+            <p>Casual Wear</p>
+        </div>
+
+        <div class="product-card">
+            <img src="c1.jpg">
+             <a href="m_tshirt.html" class="buy-btn">Buy Now</a>
+            <h5>T-Shirt & Jean</h5>
+            <span class="price">$500</span>
+            <p>Casual Wear</p>
+        </div>
+
+        <div class="product-card">
+            <img src="c9.jpg">
+            <button class="buy-btn">Buy Now</button>
+            <h5>T-Shirt & Jean</h5>
+            <span class="price">$2000</span>
+            <p>Casual wear</p>
+        </div>
+
+    </div>
+    <a href="home.html" class="back">Back</a>
+
+</section>
+
+
+    
+   <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+</body>
+</html>

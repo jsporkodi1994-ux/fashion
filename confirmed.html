@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f6fa;
+}
+
+.container {
+    width: 700px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Steps */
+.steps {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.step {
+    padding: 5px 15px;
+    border-radius: 20px;
+    background: #ddd;
+    font-size: 14px;
+}
+
+.step.active {
+    background: #ff6b6b;
+    color: #fff;
+}
+
+.line {
+    width: 50px;
+    height: 2px;
+    background: #ddd;
+}
+
+.line.active {
+    background: #ff6b6b;
+}
+
+/* Success */
+.success-icon {
+    width: 50px;
+    height: 50px;
+    background: #2ecc71;
+    color: #fff;
+    border-radius: 50%;
+    line-height: 50px;
+    font-size: 26px;
+    margin: 20px auto;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Order Summary */
+.order-summary {
+    margin-top: 30px;
+    text-align: left;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.order-summary h4 {
+    margin-bottom: 15px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.item-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.item img {
+    border-radius: 5px;
+}
+
+.item p {
+    font-size: 12px;
+    color: #777;
+}
+
+.price p {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.total {
+    font-weight: bold;
+}
+
+/* Next Steps */
+.next-steps {
+    margin-top: 30px;
+}
+
+.next-steps p {
+    font-size: 14px;
+    color: #666;
+}
+
+.buttons {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.continue {
+    background: #2d6cdf;
+    color: #fff;
+}
+
+.track {
+    background: #e0e0e0;
+}
+
+    </style>
+</head>
+<body>
+ <div id="header-placeholder"></div>
+    
+<div class="container">
+
+    <!-- Steps -->
+    <div class="steps">
+        <div class="step active">Shipping</div>
+        <div class="line active"></div>
+        <div class="step active">Payment</div>
+        <div class="line active"></div>
+        <div class="step active">Confirm</div>
+    </div>
+
+    <h2>Thank You!</h2>
+
+    <!-- Success Icon -->
+    <div class="success-icon">✔</div>
+
+    <h3>Payment Confirmed</h3>
+    <p class="subtitle">
+        Thank you for your purchase! Your order has been successfully processed.
+    </p>
+
+    <!-- Order Summary -->
+    <div class="order-summary">
+        <h4>Order Summary</h4>
+
+        <div class="item">
+            <div class="item-info">
+                <img src="cw1.jpg">
+                <div>
+                    <strong>Wireless Headphones</strong>
+                    <p>Quantity: 1</p>
+                </div>
+            </div>
+            <span>$99.99</span>
+        </div>
+
+        <div class="item">
+            <div class="item-info">
+                <img src="cw3.jpg">
+                <div>
+                    <strong>Smart Watch</strong>
+                    <p>Quantity: 1</p>
+                </div>
+            </div>
+            <span>$149.99</span>
+        </div>
+
+        <div class="price">
+            <p>Subtotal <span>$249.98</span></p>
+            <p>Shipping <span>$15.00</span></p>
+            <p class="total">Total <span>$264.98</span></p>
+        </div>
+    </div>
+
+    <!-- Next Steps -->
+    <div class="next-steps">
+        <h4>Next Steps</h4>
+        <p>
+            You will receive an email confirmation shortly with your order details and tracking information.
+            <br>If you have any questions, please contact our support team.
+        </p>
+
+        <div class="buttons">
+            <button class="continue">Continue Shopping</button>
+            <a href="track.html" class="track">View Tracking Details</a>
+        </div>
+    </div>
+
+</div>
+
+   
+       <div id="footer-placeholder"></div>
+     <script>
+        function includeHTML(file, targetId) {
+    fetch(file)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById(targetId).innerHTML = data;
+        })
+        .catch(error => console.error('Error loading HTML:', error));
+}
+
+// Call the function for the header and footer
+includeHTML('header.html', 'header-placeholder');
+includeHTML('footer.html', 'footer-placeholder');
+     </script>
+    
+</body>
+</html>
